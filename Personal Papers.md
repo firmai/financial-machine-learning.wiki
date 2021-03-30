@@ -1,0 +1,6 @@
+| repo                                                                                                                                   |   comment |   created_at |   last_commit |   star_count |
+|:---------------------------------------------------------------------------------------------------------------------------------------|----------:|-------------:|--------------:|-------------:|
+| [Financial Event Prediction using Machine Learning](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3481555)                       |       nan |          nan |           nan |          nan |
+| [Machine Learning in Asset Management—Part 1: Portfolio Construction—Trading Strategies](https://jfds.pm-research.com/content/2/1/10)  |       nan |          nan |           nan |          nan |
+| [Machine Learning in Asset Management—Part 2: Portfolio Construction—Weight Optimization](https://jfds.pm-research.com/content/2/2/17) |       nan |          nan |           nan |          nan |
+| [Machine Learning in Asset Management](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3420952)                                    |       nan |          nan |           nan |          nan |

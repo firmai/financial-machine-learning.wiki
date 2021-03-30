@@ -1,1 +1,3 @@
-Trading Signals/Strategies using deep learning
+*Trading Signals/Strategies using deep learning*
+
+ 

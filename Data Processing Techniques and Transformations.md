@@ -1,0 +1,4 @@
+| repo                                                                | comment                                                        | created_at          | last_commit         |   star_count |
+|:--------------------------------------------------------------------|:---------------------------------------------------------------|:--------------------|:--------------------|-------------:|
+| [Advanced ML](https://github.com/BlackArbsCEO/Adv_Fin_ML_Exercises) | Exercises too Financial Machine Learning (De Prado).           | 2018-04-25 17:22:40 | 2020-01-16 17:25:41 |          957 |
+| [Advanced ML II](https://github.com/hudson-and-thames/research)     | More implementations of Financial Machine Learning (De Prado). | nan                 | nan                 |          nan |

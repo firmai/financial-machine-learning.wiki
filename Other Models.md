@@ -1,0 +1,8 @@
+| repo                                                                                      | comment                                                         | created_at          | last_commit         |   star_count |
+|:------------------------------------------------------------------------------------------|:----------------------------------------------------------------|:--------------------|:--------------------|-------------:|
+| [Mixture  Models I](https://github.com/BlackArbsCEO/Mixture_Models)                       | Mixture models to predict market bottoms.                       | 2017-03-20 18:54:24 | 2017-04-25 23:35:20 |           31 |
+| [Mixture Models II](https://github.com/BlackArbsCEO/mixture_model_trading_public)         | Mixture models and stock trading.                               | 2017-12-11 17:05:38 | 2020-05-13 23:50:47 |          166 |
+| [Scikit-learn Stock Prediction](https://github.com/robertmartin8/MachineLearningStocks)   | Using python and scikit-learn to make stock predictions.        | 2017-02-12 04:50:44 | 2021-02-04 03:48:33 |          918 |
+| [Fundamental LT Forecasts](https://github.com/Hvass-Labs/FinanceOps)                      | Research in investment finance for long term forecasts.         | 2018-07-22 08:14:46 | 2021-02-17 14:39:30 |          379 |
+| [Short-Term Movement Cues](https://github.com/anfederico/Clairvoyant)                     | Identify  social/historical cues for short term stock movement. | 2016-09-12 18:38:17 | 2018-08-29 20:27:19 |         2157 |
+| [Trend Following](http://inseaddataanalytics.github.io/INSEADAnalytics/ExerciseSet2.html) | A futures trend following portfolio investment strategy.        | nan                 | nan                 |          nan |
